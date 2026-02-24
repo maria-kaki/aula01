@@ -12,7 +12,7 @@ export default function App() {
       
       <TouchableOpacity 
         style={styles.botao}
-        onPress={() => setContador(contador + 1)}
+        onPress={() => setContador(contador *1 )}
       >
         <Text style={styles.textoBotao}>Clique Aqui!</Text>
       </TouchableOpacity>
